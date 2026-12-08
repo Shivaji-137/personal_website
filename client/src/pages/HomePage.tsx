@@ -3,6 +3,7 @@ import { InView } from 'react-intersection-observer';
 
 import StarBackground from '@/components/StarBackground';
 import RocketFlyby from '@/components/RocketFlyby';
+import RomanFirstLight from '@/components/RomanFirstLight';
 import CosmicBackground from '@/components/CosmicBackground'; // black holes, lensing, etc
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -25,6 +26,7 @@ const HomePage = () => {
             <CosmicBackground />
           </div>
           <RocketFlyby />
+          <RomanFirstLight />
         </>
       )}
 

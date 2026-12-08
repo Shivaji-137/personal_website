@@ -120,7 +120,7 @@ const NoticeBanner = () => {
 const HeroSection = () => {
   const [text, setText] = useState('');
   const [isTypingComplete, setIsTypingComplete] = useState(false);
-  const fullText = "Hi, I'm Shivaji Chaulagain";
+  const fullText = "Shivaji Chaulagain";
 
   useEffect(() => {
     let i = 0;
